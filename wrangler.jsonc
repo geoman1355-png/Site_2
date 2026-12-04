@@ -1,8 +1,11 @@
-
 {
-  "name": "afterhours",
-  "compatibility_date": "2026-12-03",
-  "assets": {
-    "directory": "./"
-  }
+  // ...
+  "observability": {
+    "logs": {
+      "enabled": true,
+      "invocation_logs": true,
+      "persist": true
+    }
+  },
+  // ...
 }
